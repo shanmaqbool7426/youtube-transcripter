@@ -2,6 +2,8 @@ from flask import Flask, render_template, request, jsonify
 from youtube_transcript_api import YouTubeTranscriptApi
 import re
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 ytt_api = YouTubeTranscriptApi()
